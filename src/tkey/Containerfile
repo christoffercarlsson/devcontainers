@@ -1,6 +1,6 @@
 FROM ghcr.io/christoffercarlsson/tkey-builder@sha256:8f8a35bc4bafc3a191faef66e6198a0ac8eaa6b2ec4edd7ddbe880449362b46f AS tkey-builder
 
-FROM ghcr.io/christoffercarlsson/devcontainers/python@sha256:16d8a5ff9b3df0fd52e4854a81b3033c1fce7f28f68d37703526d15ceb5e572e AS runtime
+FROM ghcr.io/christoffercarlsson/devcontainers/python:latest AS runtime
 
 RUN export DEBIAN_FRONTEND=noninteractive \
     && apt-get update \
