@@ -1,4 +1,4 @@
-FROM ghcr.io/christoffercarlsson/tkey-builder@sha256:8f8a35bc4bafc3a191faef66e6198a0ac8eaa6b2ec4edd7ddbe880449362b46f AS tkey-builder
+FROM ghcr.io/christoffercarlsson/tkey-builder:latest AS tkey-builder
 
 FROM ghcr.io/christoffercarlsson/devcontainers/python:latest AS runtime
 
